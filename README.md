@@ -1,6 +1,14 @@
-# DSA Boot.dev
+<div align="center">
+  <img src="./assets/image.png" alt="Boot.dev" width="800">
+</div>
 
-This repository holds my Data Structures and Algorithms work following Boot.dev's free YouTube course.
+# Data Structures & Algorithms
 
-- `lessons/` — one Jupyter notebook per chapter.
-- `scripts/` — standalone Python practice files.
+This repository documents my progress through [Boot.dev](https://boot.dev)'s free Data Structures and Algorithms course.
+
+## Repository Structure
+
+| Directory | Purpose |
+| --- | --- |
+| [`lessons/`](./lessons) | Jupyter notebooks organized by course chapter |
+| [`scripts/`](./scripts) | Standalone Python practice files |
